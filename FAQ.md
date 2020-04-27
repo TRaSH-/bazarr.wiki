@@ -1,0 +1,81 @@
+- [How to report a problem?](#how-to-report-a-problem)
+- [How do I enable the debug log?](#how-do-i-enable-the-debug-log)
+- [Where can I find the logs or database?](#where-can-i-find-the-logs-or-database)
+- [This path doesn't seems to be valid.](#this-path-doesnt-seems-to-be-valid)
+- [Why (or) do I need the Anti-Captcha?](#why-or-do-i-need-the-anti-captcha)
+- [Why doesn't it find any subtitles?](#why-doesnt-it-find-any-subtitles)
+
+
+
+## Where can I find the logs or database? ##
+
+>You can find the location for your database and logfile in the following location depending where and how you installed it.
+>
+>**Windows Installation:**
+>`%programdata%\Bazarr`
+>
+> **Dockers: linuxserver/bazarr**
+>`/config/db` and `/config/log`
+>
+>**Dockers: hotio/bazarr**
+>`/config/app/db` and `/config/app/log`
+>
+>**Source and other Installation:**
+>`data directory inside bazarr root directory`
+
+------
+
+## This path doesn't seems to be valid. ##
+
+>If you're getting a error that looks like this:
+>
+>![image-20200105165745844.png](images/image-20200105165745844.png)
+>
+>This can be for various reasons, but the most common is,  Bazarr is running as a service, which causes one of two things:
+>
+>**Bazarr service runs under Local System account that won't be able to access network shares.** 
+>Run Bazarr's service as another user that has access to that share.  You need to change the account used for Bazarr service in `services.msc` console. 
+>
+>**You're using a mapped network drive (not a UNC path).** 
+>Change your paths to UNC paths (`\\server\share`) both in Sonarr, Radarr and Bazarr will be able to access those files.
+>
+>**Your docker/containers volume paths don't match with Sonarr/Radarr**
+>make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
+
+------
+
+## Why (or) do I need the Anti-Captcha? ##
+
+>***Some providers require a Anti-Captcha when using their API.***
+>
+>![image-20191224233022948](images/image-20191224233022948.png)
+>
+>Choose the Anti-Captcha provider you want to use. and add the needed credentials.
+>We recommend [Anti-Captcha.com](https://anti-captcha.com/).
+
+------
+
+## Why doesn't it find any subtitles? ##
+
+> Please check if you've done the following settings.
+> [First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
+
+------
+
+## How do I enable the debug log? ##
+
+> Settings => General
+> ![](images/image-20200411192039147.png)
+
+------
+
+## How to report a problem? ##
+
+>1. Start with enabling the debug log.
+>2. Clear your logs and then try again to replicate your issue.
+>3. Paste your logs on one of the following site.
+>   - https://gist.github.com/
+>   - https://hastebin.com/
+>   - https://pastebin.com/
+>4. Provide a full description on [Discord](https://discord.gg/MH2e2eb) or [Github](https://github.com/morpheus65535/bazarr/issues/new?template=bug_report.md) with a link to the debug log.
+
