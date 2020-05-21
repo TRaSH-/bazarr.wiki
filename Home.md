@@ -2,7 +2,7 @@ The Bazarr wiki should help guide you through installation and setup as well as 
 
 ### Getting Started ###
 
-- [Installation](https://github.com/TRaSH-/bazarr/wiki/Installation)
+- [[Installation]]
 - [Setup Guide](https://github.com/TRaSH-/bazarr/wiki/Setup-Guide)
 - [Docker](https://github.com/TRaSH-/bazarr/wiki/Docker)
 - [Autostart on Linux/Windows/MacOS](https://github.com/TRaSH-/bazarr/wiki/Autostart)
