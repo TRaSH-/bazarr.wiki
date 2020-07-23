@@ -7,7 +7,7 @@
 
 
 
-## Where can I find the logs or database? ##
+### Where can I find the logs or database?
 
 >You can find the location for your database and logfile in the following location depending where and how you installed it.
 >
@@ -25,7 +25,7 @@
 
 ------
 
-## This path doesn't seems to be valid. ##
+### This path doesn't seems to be valid.
 
 >If you're getting a error that looks like this:
 >
@@ -41,10 +41,20 @@
 >
 >**Your docker/containers volume paths don't match with Sonarr/Radarr**
 >make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
+>*If you're using dockers and get this warning and need help with it provide us with the dockercompose or docker build command of Bazarr and Sonarr/Radarr !!!*
+>If you're using a system with a GUI to configure dockers use on of the following from terminal(putty) to get the dockercompose or docker build command.
+>`docker run --rm -v /var/run/docker.sock:/var/run/docker.sock assaflavie/runlike CONTAINER_NAME`
+>
+>*or*
+>
+>`docker run --rm -v /var/run/docker.sock:/var/run/docker.sock red5d/docker-autocompose CONTAINER_NAME`
+>
+>*And yes this even works on a Synology,*
+>*if you don't know how you probably didn't read the [[Installation-Synology]]*
 
 ------
 
-## Why (or) do I need the Anti-Captcha? ##
+### Why (or) do I need the Anti-Captcha?
 
 >***Some providers require a Anti-Captcha when using their API.***
 >
@@ -55,21 +65,21 @@
 
 ------
 
-## Why doesn't it find any subtitles? ##
+### Why doesn't it find any subtitles?
 
 > Please check if you've done the following settings.
 > [First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
 
 ------
 
-## How do I enable the debug log? ##
+### How do I enable the debug log?
 
 > Settings => General
-> ![](images/image-20200411192039147.png)
+> ![](images/image-20200519215100814.png)
 
 ------
 
-## How to report a problem? ##
+### How to report a problem?
 
 >1. Start with enabling the debug log.
 >2. Clear your logs and then try again to replicate your issue.
@@ -77,5 +87,5 @@
 >   - https://gist.github.com/
 >   - https://hastebin.com/
 >   - https://pastebin.com/
->4. Provide a full description on [Discord](https://discord.gg/MH2e2eb) or [Github](https://github.com/morpheus65535/bazarr/issues/new?template=bug_report.md) with a link to the debug log.
+>4. Follow the step provided in [[Asking for help or report a problem]]
 
