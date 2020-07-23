@@ -65,20 +65,22 @@ Options: Standard, Anime, Daily
 
 > **You should only use this section if Sonarr and Bazarr use a different path to access the same episode file (.mkv).**
 > **(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)**
+> ![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**IF YOU GOT THE SAME VALUES ON BOTH SIDES THEN YOU DON'T NEED IT !!!**
+>
+>**IT SHOULD ALSO BE REMOVED OR ELSE YOU WILL GET A ERROR.![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**
 
 Click on `Add` and you will get a popup window
 ![image-20200723144122748](images/image-20200723144122748.png)
 
 Ex.:
-* Browse(*) or type the path for Sonarr: `/media/tv_shows/seriesX/`
+* Browse or type the path for Sonarr: `/media/tv_shows/seriesX/`
 * Browse or type the path for Bazarr: `\\nas\tv\seriesX\
 
 The common part of both path can be discarded and you should use those values:
 * Path for Sonarr: `/media/tv_shows/`
 * Path for Bazarr: `\\nas\tv\`
 
-(*) = ***If Sonarr runs on a different device or in another docker container you can't browse to it !!!***
-***also keep in mind if everything runs on dockers you normally don't need to use this except if you got messed up paths and then it would be smarter to fix those first to have consistent and well planned paths.***
+*If everything runs on dockers you normally don't need to use this except if you got messed up paths and then it would be smarter to fix those first to have consistent and well planned paths.*
 
 ### Radarr
 
@@ -144,8 +146,6 @@ Select the subtitles providers you would like to enable. it's best to select mul
 Some subtitle providers requires a extra paid Anti-Captcha Service.
 
 *If possible don't forget to support them for their free service*
-
-
 
 Now wait till Bazarr get's all the info needed from Sonarr/Radarr.
 
