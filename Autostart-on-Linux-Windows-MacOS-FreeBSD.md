@@ -8,7 +8,6 @@
 ### Windows
 
 > **If you used the installer then it's already set for autostart.**
-
 > If you installed it in another way in windows you can use the following.
 >
 >####  Installing Bazarr as a Windows Service using NSSM

@@ -65,9 +65,12 @@ Options: Standard, Anime, Daily
 
 > **You should only use this section if Sonarr and Bazarr use a different path to access the same episode file (.mkv).**
 > **(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)**
-> ![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**IF YOU GOT THE SAME VALUES ON BOTH SIDES THEN YOU DON'T NEED IT !!!**
 >
->**IT SHOULD ALSO BE REMOVED OR ELSE YOU WILL GET A ERROR.![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**
+> ![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)
+> **IF YOU GOT THE SAME VALUES ON BOTH SIDES THEN YOU DON'T NEED IT !!!**
+>
+> **IT SHOULD ALSO BE REMOVED OR ELSE YOU WILL GET A ERROR.**
+> **![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)**
 
 Click on `Add` and you will get a popup window
 ![image-20200723144122748](images/image-20200723144122748.png)
