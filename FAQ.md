@@ -29,7 +29,7 @@
 
 >If you're getting a error that looks like this:
 >
->![image-20200105165745844.png](images/image-20200105165745844.png)
+>![image-20200723180256943](images/image-20200723180256943.png)
 >
 >This can be for various reasons, but the most common is,  Bazarr is running as a service, which causes one of two things:
 >
@@ -58,7 +58,7 @@
 
 >***Some providers require a Anti-Captcha when using their API.***
 >
->![image-20191224233022948](images/image-20191224233022948.png)
+>![image-20200723180451078](images/image-20200723180451078.png)
 >
 >Choose the Anti-Captcha provider you want to use. and add the needed credentials.
 >We recommend [Anti-Captcha.com](https://anti-captcha.com/).
