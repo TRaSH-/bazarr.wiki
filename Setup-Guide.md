@@ -149,7 +149,7 @@ Some subtitle providers requires a extra paid Anti-Captcha Service.
 
 Now wait till Bazarr get's all the info needed from Sonarr/Radarr.
 
-If you still have questions please check the [Troubleshooting](wiki#troubleshooting) section in the wiki.
+If you still have questions please check the [Troubleshooting](/wiki#troubleshooting) section in the wiki.
 For more info about the other settings check the [[Settings]] wiki.
 Also don't forget to take a look [[First time installation configuration]] !!!
 
