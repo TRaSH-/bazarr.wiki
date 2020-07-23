@@ -4,7 +4,7 @@ The Bazarr wiki should help guide you through installation and setup as well as 
 
 - [[Installation]]
 - [[Setup Guide]]
-- [[Autostart on Linux/Windows/MacOS/FreeBSD]]
+- [Autostart on Linux/Windows/MacOS](https://github.com/TRaSH-/bazarr/wiki/Autostart)
 
 ### Troubleshooting ###
 
