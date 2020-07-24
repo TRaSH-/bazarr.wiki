@@ -4,6 +4,7 @@
 - [This path doesn't seems to be valid.](#this-path-doesnt-seems-to-be-valid)
 - [Why (or) do I need the Anti-Captcha?](#why-or-do-i-need-the-anti-captcha)
 - [Why doesn't it find any subtitles?](#why-doesnt-it-find-any-subtitles)
+- [I'm a cloud user or run on a low powered device?](#im-a-cloud-user-or-run-on-a-low-powered-device)
 
 
 
@@ -41,16 +42,20 @@
 >
 >**Your docker/containers volume paths don't match with Sonarr/Radarr**
 >make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
->*If you're using dockers and get this warning and need help with it provide us with the dockercompose or docker build command of Bazarr and Sonarr/Radarr !!!*
->If you're using a system with a GUI to configure dockers use on of the following from terminal(putty) to get the dockercompose or docker build command.
+>
+>*If you're using dockers and get this warning and need help with it provide us with the docker compose or docker build command of Bazarr and Sonarr/Radarr !!!*
+>*If you're using a system with a GUI(Synology, Unraid, OVM, etc) to configure dockers use on of the following from terminal(putty) to get the docker compose or docker build command.*`
+>
 >`docker run --rm -v /var/run/docker.sock:/var/run/docker.sock assaflavie/runlike CONTAINER_NAME`
 >
 >*or*
 >
 >`docker run --rm -v /var/run/docker.sock:/var/run/docker.sock red5d/docker-autocompose CONTAINER_NAME`
 >
->*And yes this even works on a Synology,*
+>*And yes this even works on a Synology*
 >*if you don't know how you probably didn't read the [[Installation-Synology]]*
+>
+>**You might need to make use of [Paths Mapping](https://github.com/TRaSH-/bazarr/wiki/Settings#path-mappings)**
 
 ------
 
@@ -88,4 +93,8 @@
 >   - https://hastebin.com/
 >   - https://pastebin.com/
 >4. Follow the step provided in [[Asking for help or report a problem]]
+
+### I'm a cloud user or run on a low powered device?
+
+> We've collected a few Tips & Tweaks that could help that you can find in [[Performance-Tuning]]
 
