@@ -284,9 +284,65 @@ Options: Standard, Anime, Daily
 ### Providers
 
 > ![image-20200520235129443](images/image-20200520235129443.png)
-
-Select the subtitles providers you would like to enable. it's best to select multiple providers and create/use a account with them especially when you got allot of wanted subtitles.
+>
+>Select the subtitles providers you would like to enable. it's best to select multiple providers and create/use a account with them especially when you got allot of wanted subtitles.
 Some subtitle providers requires a extra paid Anti-Captcha Service.
+>
+>***If possible don't forget to support them for their free service***
 
-*If possible don't forget to support them for their free service*
+------
+
+### Notifications
+
+>For each provider, you need to enable it (if desired) and, in the corresponding input field, provide a valid config string as described in Apprise [wiki](https://github.com/caronc/apprise/wiki).
+
+------
+
+### Scheduler
+
+#### Sonarr/Radarr Sync
+
+> ![image-20200724144801431](images/image-20200724144801431.png)
+>
+> ##### Update Series list from Sonarr
+> How often sync with Sonarr for new Series
+>
+> ##### Update Episodes list from Sonarr
+> How often sync with Sonarr for new Episodes
+>
+> ##### Update Movies list from Radarr
+> How often sync with Radarr for new Movies
+
+#### Disk Indexing
+
+> ![image-20200724145153311](images/image-20200724145153311.png)
+>
+> ##### Update all Episode Subtitles from disk
+> How often should Bazarr Update all Episodes Subtitles from disk
+>
+> - Daily
+> - Weekly
+> - Manually
+>
+> ###### Day of the week
+> Which day of the week
+>
+> ###### Hour of the day
+> Which hour of the day
+>
+> ##### Update all Movie Subtitles from disk
+> Same as series
+
+#### Search and Upgrade Subtitles
+
+>![image-20200724145514902](images/image-20200724145514902.png)
+>
+>##### Search for Missing Series Subtitles
+>How often should Bazarr Search for Missing Series Subtitles
+>
+>##### Search for Missing Movies Subtitles
+>How often should Bazarr Search for Missing Movies Subtitles
+>
+>##### Upgrade previously downloaded Subtitles
+>How often should BazarrUpgrade previously downloaded Subtitles
 
