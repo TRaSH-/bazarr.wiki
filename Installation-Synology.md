@@ -35,8 +35,8 @@ Remember these values for later use.
 >(*yes we know it's not recommended to use the admin account but if you already know this then you wouldn't need to read this*) ;)
 
 ### Now you got 2 options to install Bazarr.
-1. [Install Bazarr with the GUI in the Synology interface (Takes longer)](/morpheus65535/bazarr/wiki/Installation-Synology#install-bazarr-with-the-gui-in-the-synology-interface-takes-longer)
-2. [Install Bazarr using SSH](/morpheus65535/bazarr/wiki/Installation-Synology#install-bazarr-using-ssh) 
+1. [Install Bazarr with the GUI in the Synology interface (Takes longer)](#install-bazarr-with-the-gui-in-the-synology-interface-takes-longer)
+2. [Install Bazarr using SSH](#install-bazarr-using-ssh) 
 
 ------
 

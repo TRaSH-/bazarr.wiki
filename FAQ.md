@@ -5,6 +5,8 @@
 - [Why (or) do I need the Anti-Captcha?](#why-or-do-i-need-the-anti-captcha)
 - [Why doesn't it find any subtitles?](#why-doesnt-it-find-any-subtitles)
 - [I'm a cloud user or run on a low powered device?](#im-a-cloud-user-or-run-on-a-low-powered-device)
+- [What are Forced Subtitles?](#what-are-forced-subtitles)
+- [What are Embedded Subtitles?](#what-are-embedded-subtitles)
 
 
 
@@ -98,3 +100,13 @@
 
 > We've collected a few Tips & Tweaks that could help that you can find in [[Performance-Tuning]]
 
+### What are Forced Subtitles?
+
+>Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
+>
+>- Like Drakhari in Game of Thrones.
+>- Star Trek when some speaks Klingon.
+
+### What are Embedded Subtitles?
+
+> Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)

@@ -4,14 +4,14 @@ And when you got allot of missing Subtitles.
 ### Disable periodic scan for existing Subtitles.
 
 > ![](images/image-20200724170813991.png)
-> `Settings => Scheduler => Disk Indexing`
+> `Settings` => `Scheduler` => `Disk Indexing`
 > Change the settings to Manually to Disable it.
 > This means that Bazarr won't scan your drive for existing subtitles and only knows about subtitles that Bazarr added !!!
 
 ### Reduce the frequency of searching for missing Subtitles.
 
 >![image-20200724171225229](images/image-20200724171225229.png)
->`Settings => Scheduler => Search and Upgrade Subtitles`
+>`Settings` => `Scheduler` => `Search and Upgrade Subtitles`
 >If you got allot of missing/wanted subtitles change the  search frequency to a bigger interval.
 >6 - 12/24 Hours could give better results.
 >Change this option also if you often see in the logs something like:
@@ -20,14 +20,14 @@ And when you got allot of missing Subtitles.
 ### Enable Adaptive Searching.
 
 > ![image-20200724174903909](images/image-20200724174903909.png)
-> `Settings => Subtitles => Performance / Optimization`
+> ``Settings` => `Subtitles` => `Performance / Optimization`
 > Enable `Adaptive Searching`
 >
 > This setting reduce the searching frequency of specific media file after some time. This prevent searching every x hours for a subtitles that may not exist at all for now. Adaptive searching should be (Always) enabled when you got many missing subtitles.
 
 ### Disable scan for embedded Subtitles.
 
-> `Settings => Subtitles => Performance / Optimization`
+> ``Settings` => `Subtitles` => `Performance / Optimization`
 > Disable `Use Embedded Subtitles`
 > Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
 > Bazarr needs to look inside the video container to know which subtitles are in it this can be resource intensive for some low powered devices and also give issues with API Limits if you store your media on the cloud.

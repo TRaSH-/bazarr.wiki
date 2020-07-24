@@ -13,14 +13,17 @@
 
 >![image-20200723194801432](images/image-20200723194801432.png)
 >
->##### Bind Address:
+>##### Bind Address
+>
 >Valid IP4 address or '0.0.0.0' for all interfaces
 >**Leave it as `0.0.0.0` if you want to listen on every available IP address (recommended). If you are running inside a docker container, that's the recommended value.**
 >
->##### Port Number:
+>##### Port Number
+>
 >Should be an available TCP port on the computer running Bazarr. Default is 6767 and is the recommended value.
 >
 >##### URL Base:
+>
 >This option give your the opportunity to serve Bazarr in a sub-directory. Ex.: `http://127.0.0.1:6767/bazarr/` instead of the default `http://127.0.0.1:6767/`
 >
 >Meanly used when you use a reverse proxy, if you don't use a reverse proxy or don't know what it is leave this empty !!!
@@ -29,37 +32,48 @@
 
 >![image-20200723195938008](images/image-20200723195938008.png)
 >
->##### Authentication:
+>##### Authentication
+>
 >Select the type of authentication process desired from basic (browser popup) or forms login. Be aware that basic auth is not secure if not used in conjonction with SSL (using a reverse proxy).
 >
->##### Username:
+>##### Username
+>
 >Enter here the username to access Bazarr.
 >
->##### Password:
+>##### Password
+>
 >Enter here the password to access Bazarr.
 >
->##### API Key:
+>##### API Key
+>
 >Your API Key.
 
 #### Proxy
 
 >![image-20200723200207185](images/image-20200723200207185.png)
 >
->##### Type:
+>##### Type
+>
 >Select the desired proxy type from HTTP(S), Socks4 or Socks5.
 >
->##### Hostname:
+>##### Hostname
+>
 >Enter here the hostname of your proxy.
->##### Port:
+>
+>##### Port
+>
 >Enter here the TCP port of your proxy.
 >
->##### Username:
+>##### Username
+>
 >Enter here the username (if required) to authenticate to your proxy.
 >
->##### Password:
+>##### Password
+>
 >Enter here the password (if required) to authenticate to your proxy.
 >
->##### Ignored addresses:
+>##### Ignored addresses
+>
 >Enter here (if required), a list of comma separated hostname or IPv4 addresses to be excluded from going through the proxy.
 
 #### UI
@@ -88,26 +102,31 @@
 
 >![image-20200520223746802](images/image-20200520223746802.png)
 >
->##### Hostname or IP address:
+>##### Hostname or IP address
+>
 >Enter the hostname or the IP address of the computer running your Sonarr instance.
 >
-> **Be aware that when using Bazarr in docker, you cannot reach another container on the same Docker host using the loopback address (ex.: 127.0.0.1 or localhost). Loopback address refer to the Bazarr Docker container, not the Docker host.**
+>**Be aware that when using Bazarr in docker, you cannot reach another container on the same Docker host using the loopback address (ex.: 127.0.0.1 or localhost). Loopback address refer to the Bazarr Docker container, not the Docker host.**
 >
->##### Port Number:
+>##### Port Number
+>
 >Enter the TCP port of your Sonarr instance. Default is 8989.
 >
 >##### URL Base:
+>
 >Mainly used by those who expose Sonarr behind a reverse proxy (ex.: /sonarr). Don't forget the leading slash. In fact, it should look exactly the same as in Sonarr settings. Meanly used when you use a reverse proxy.
 >
 >**If you don't use a reverse proxy or don't know what it is leave this empty !!!**
 >
 >##### SSL enabled:
->Enable this if your Sonarr instance is exposed trough SSL.
->  **Not needed if you reach it with a local IP address.**
 >
->##### API key:
+>Enable this if your Sonarr instance is exposed trough SSL.
+>**Not needed if you reach it with a local IP address.**
+>
+>##### API key
+>
 >Enter your Sonarr API key here.
-> **Click the "Test" button after filling in all the fields. Make sure the test is successful before you proceed.**
+>**Click the "Test" button after filling in all the fields. Make sure the test is successful before you proceed.**
 
 #### Options
 
@@ -121,11 +140,11 @@
 >
 >##### Exluded Tags
 >Episodes from series with those tags (case sensitive) in Sonarr will be excluded from automatic download of Subtitles.
-In Sonarr you add a own made tag for different reason to a shows, in this case the shows with this tag will be ignored by Bazarr. examples: `dutch`, `anime` 
+>In Sonarr you add a own made tag for different reason to a shows, in this case the shows with this tag will be ignored by Bazarr. examples: `dutch`, `anime` 
 >
 >##### Excluded Series Types
 >Episodes from series with those types in Sonarr will be excluded from automatic download of Subtitles.
-Options: Standard, Anime, Daily
+>Options: Standard, Anime, Daily
 
 #### Path Mappings
 
@@ -247,7 +266,7 @@ Options: Standard, Anime, Daily
 >
 > ##### Single Language:
 > We don't recommend enabling this option unless absolutely required (ie: media player not supporting language code in subtitles filename). Be aware the language code (ex.: en) is not going to be included in the subtitles file name when enabling this.
-**Recommended value is off**
+> **Recommended value is off**
 >
 > ##### Enabled Languages:
 > Select the languages you want to be able to use in Bazarr. This doesn't add any required languages to series or movies, it just filter out the language list everywhere in the UI to have a more readable drop-down.
