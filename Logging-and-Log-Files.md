@@ -1,5 +1,3 @@
-## Logging and Log Files
-
 If you need help with Bazarr or want to report a problem it's best to start with a Debug log.
 
 ### How do you enable the debug log

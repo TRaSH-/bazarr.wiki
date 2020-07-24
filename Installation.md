@@ -59,6 +59,8 @@ Configuration files for Bazarr are stored in `/config`.
 
 > For more info on how to configure the images, info about their used tags and their correlation to bazarr branches, visit their respective Docker Hub pages.
 
+------
+
 ### Linux
 
 - (Ubuntu / Debian) Install [GIT](http://git-scm.com/) with `apt-get install git-core python3-pip python3-distutils`

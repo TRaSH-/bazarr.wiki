@@ -1,12 +1,12 @@
 - [Windows](#windows)
-- [Installing Bazarr as a Windows Service using NSSM](#installing-bazarr-as-a-windows-service-using-nssm)
+
 - [Linux](#linux)
-- [systemd service file for Debian Ubuntu](#systemd-service-file-for-debian-ubuntu)
-- [Upstart script for Debian Ubuntu](#upstart-script-for-debian-ubuntu)
+
 - [MacOS](#macos)
-- [LaunchAgent on MacOS](#launchagent-on-macos)
+
 - [FreeBSD](#freebsd)
-- [Starting on boot](#starting-on-boot)
+
+  
 
 ### Windows
 
