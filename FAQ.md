@@ -94,9 +94,13 @@ Please check if you've done the following settings.
    - <https://pastebin.com/>
 4. Follow the step provided in [[Asking for help or report a problem]]
 
+------
+
 ### I'm a cloud user or run on a low powered device
 
 We've collected a few Tips & Tweaks that could help that you can find in [[Performance-Tuning]]
+
+------
 
 ### What are Forced Subtitles
 
@@ -105,6 +109,11 @@ Forced subtitle is the subtitle appearing on screen when the characters speak a 
 - Like Drakhari in Game of Thrones.
 - Star Trek when some speaks Klingon.
 
+------
+
 ### What are Embedded Subtitles
 
 Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
+
+------
+

@@ -4,7 +4,7 @@ If you need help with Bazarr or want to report a problem it's best to start with
 
 ### How do you enable the debug log
 
-**Settings => General**
+`Settings` => `General`
 
 ![](images/image-20200519215100814.png)
 

@@ -50,7 +50,7 @@ If you installed it in another way in windows you can use the following.
 
 #### systemd service file for Debian Ubuntu
 
-**Be aware that this is provided as-is without any support from the team.**
+> **Be aware that this is provided as-is without any support from the team.**
 
 This is a systemd service file created by users of Bazarr. It assume you've installed Bazarr in: `/opt/bazarr`.
 

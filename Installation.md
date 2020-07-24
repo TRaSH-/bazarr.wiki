@@ -1,7 +1,5 @@
 - [Windows](#windows)
 - [Docker](#docker)
-- [hotio/bazarr](#hotiobazarr)
-- [linuxserver/bazarr](#linuxserverbazarr)
 - [Linux](#linux)
 - [MacOS](#macos)
 - [FreeBSD](#freebsd)
@@ -50,9 +48,6 @@ Updates: `every 30 minutes for apps and every hour for upstream image updates`
 
 Configuration files for Bazarr are stored in `/config/app`. 
 
-
-For more info on how to configure the images, info about their used tags and their correlation to bazarr branches, visit their respective Docker Hub pages.
-
 ### [linuxserver/bazarr](https://hub.docker.com/r/linuxserver/bazarr)
 
 Maintained by: [linuxserver](https://github.com/linuxserver)  
@@ -62,7 +57,8 @@ Updates: `regular and timely application updates`
 
 Configuration files for Bazarr are stored in `/config`.
 
-------
+> For more info on how to configure the images, info about their used tags and their correlation to bazarr branches, visit their respective Docker Hub pages.
+
 ### Linux
 
 - (Ubuntu / Debian) Install [GIT](http://git-scm.com/) with `apt-get install git-core python3-pip python3-distutils`
@@ -99,17 +95,17 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 6. Install virtualenv `pip install virtualenv`
 7. Create A Python 3.7 Virtual Environment `virtualenv -p /usr/local/bin/python venv`
 8. Activate The Virtual Environment `source venv/bin/activate`
- 9. Change Directory To Applications `cd /Applications`
- 10. Get Bazarr `git clone https://github.com/morpheus65535/bazarr.git`
- 11. Change Directory To bazarr `cd bazarr`
- 12. Install bazarr requirements `python -m pip install -r requirements.txt`
- 13. Run bazarr `Python bazarr.py`
+9. Change Directory To Applications `cd /Applications`
+10. Get Bazarr `git clone https://github.com/morpheus65535/bazarr.git`
+11. Change Directory To bazarr `cd bazarr`
+12. Install bazarr requirements `python -m pip install -r requirements.txt`
+13. Run bazarr `Python bazarr.py`
 
- To Run bazarr in future, open Terminal, Repeat steps 8, 9, 11, 13.
+To Run bazarr in future, open Terminal, Repeat steps 8, 9, 11, 13.
 
- bazarr will run in this Terminal session. Closing session will stop bazarr.
+bazarr will run in this Terminal session. Closing session will stop bazarr.
 
- Access bazarr via browser at https://localhost:6767/
+Access bazarr via browser at https://localhost:6767/
 
 ------
 ### FreeBSD
@@ -118,20 +114,20 @@ Instruction as provided by @Derkades: and fixes by @sindreruud
 
 Disclaimer: I don't know how rc.d works so the script is pretty crappy and doesn't have start/stop/status functionality. It only starts the program on startup, which was enough for me.
 
- 1. Install the required software `pkg update && pkg install git python3 py3X-pip py3X-libxml2 libxslt py3X-sqlite3` where `py3X` must be replaced with the Python3 version you use for Bazarr.
+1. Install the required software `pkg update && pkg install git python3 py3X-pip py3X-libxml2 libxslt py3X-sqlite3` where `py3X` must be replaced with the Python3 version you use for Bazarr.
 
- 2. `cd /usr/local/share`
+2. `cd /usr/local/share`
 
- 3. Clone the repository using `git clone https://github.com/morpheus65535/bazarr.git` (this will download the files to `/usr/local/share`)
+3. Clone the repository using `git clone https://github.com/morpheus65535/bazarr.git` (this will download the files to `/usr/local/share`)
 
- 4. `cd bazarr`
+4. `cd bazarr`
 
- 5. Install Python requirements using `pip install -r requirements.txt`
+5. Install Python requirements using `pip install -r requirements.txt`
 
 
-   - If you get this error message: `pip: Command not found`, you can refer to [#642](https://github.com/morpheus65535/bazarr/issues/642).
+> If you get this error message: `pip: Command not found`, you can refer to [#642](https://github.com/morpheus65535/bazarr/issues/642).
 
- 6. Check if it works `python3 bazarr.py`. You should see `BAZARR is started and waiting for request on http://0.0.0.0:6767/`
+6. Check if it works `python3 bazarr.py`. You should see `BAZARR is started and waiting for request on http://0.0.0.0:6767/`
 
 ------
 ### Synology
