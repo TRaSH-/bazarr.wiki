@@ -1,5 +1,7 @@
 [[Using Nginx]](##using-nginx-and-bazarr-base-url)
+
 [[Using Apache]](#using-apache-2312-or-greater-and-bazarr-base-url)
+
 [[Dockers]](#dockers)
 
 ### Using Nginx and /bazarr/ base url:
