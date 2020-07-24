@@ -1,112 +1,110 @@
-- [How to report a problem?](#how-to-report-a-problem)
-- [How do I enable the debug log?](#how-do-i-enable-the-debug-log)
-- [Where can I find the logs or database?](#where-can-i-find-the-logs-or-database)
-- [This path doesn't seems to be valid.](#this-path-doesnt-seems-to-be-valid)
-- [Why (or) do I need the Anti-Captcha?](#why-or-do-i-need-the-anti-captcha)
-- [Why doesn't it find any subtitles?](#why-doesnt-it-find-any-subtitles)
-- [I'm a cloud user or run on a low powered device?](#im-a-cloud-user-or-run-on-a-low-powered-device)
-- [What are Forced Subtitles?](#what-are-forced-subtitles)
-- [What are Embedded Subtitles?](#what-are-embedded-subtitles)
+- [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)
+- [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)
+- [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)
+- [Why doesn't it find any subtitles](#why-doesnt-it-find-any-subtitles)
+- [How do I enable the debug log](#how-do-i-enable-the-debug-log)
+- [How to report a problem](#how-to-report-a-problem)
+- [I'm a cloud user or run on a low powered device](#im-a-cloud-user-or-run-on-a-low-powered-device)
+- [What are Forced Subtitles](#what-are-forced-subtitles)
+- [What are Embedded Subtitles](#what-are-embedded-subtitles)
 
+### Where can I find the logs or database
 
+You can find the location for your database and logfile in the following location depending where and how you installed it.
 
-### Where can I find the logs or database?
+**Windows Installation:**
+`%programdata%\Bazarr`
 
->You can find the location for your database and logfile in the following location depending where and how you installed it.
->
->**Windows Installation:**
->`%programdata%\Bazarr`
->
-> **Dockers: linuxserver/bazarr**
->`/config/db` and `/config/log`
->
->**Dockers: hotio/bazarr**
->`/config/app/db` and `/config/app/log`
->
->**Source and other Installation:**
->`data directory inside bazarr root directory`
+**Dockers: linuxserver/bazarr**
+`/config/db` and `/config/log`
+
+**Dockers: hotio/bazarr**
+`/config/app/db` and `/config/app/log`
+
+**Source and other Installation:**
+`data directory inside bazarr root directory`
 
 ------
 
-### This path doesn't seems to be valid.
+### This path doesn't seems to be valid
 
->If you're getting a error that looks like this:
+If you're getting a error that looks like this:
+
+![image-20200723180256943](images/image-20200723180256943.png)
+
+This can be for various reasons, but the most common is,  Bazarr is running as a service, which causes one of two things:
+
+**Bazarr service runs under Local System account that won't be able to access network shares.**
+Run Bazarr's service as another user that has access to that share.  You need to change the account used for Bazarr service in `services.msc` console.
+
+**You're using a mapped network drive (not a UNC path).**
+Change your paths to UNC paths (`\\server\share`) both in Sonarr, Radarr and Bazarr will be able to access those files.
+
+**Your docker/containers volume paths don't match with Sonarr/Radarr**
+make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
+
+> *If you're using dockers and get this warning and need help with it provide us with the docker compose or docker build command of Bazarr and Sonarr/Radarr !!!*
+> *If you're using a system with a GUI(Synology, Unraid, OVM, etc) to configure dockers use on of the following from terminal(putty) to get the docker compose or docker build command.*`
 >
->![image-20200723180256943](images/image-20200723180256943.png)
+> `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock assaflavie/runlike CONTAINER_NAME`
 >
->This can be for various reasons, but the most common is,  Bazarr is running as a service, which causes one of two things:
+> *or*
 >
->**Bazarr service runs under Local System account that won't be able to access network shares.** 
->Run Bazarr's service as another user that has access to that share.  You need to change the account used for Bazarr service in `services.msc` console. 
+> `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock red5d/docker-autocompose CONTAINER_NAME`
 >
->**You're using a mapped network drive (not a UNC path).** 
->Change your paths to UNC paths (`\\server\share`) both in Sonarr, Radarr and Bazarr will be able to access those files.
->
->**Your docker/containers volume paths don't match with Sonarr/Radarr**
->make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
->
->*If you're using dockers and get this warning and need help with it provide us with the docker compose or docker build command of Bazarr and Sonarr/Radarr !!!*
->*If you're using a system with a GUI(Synology, Unraid, OVM, etc) to configure dockers use on of the following from terminal(putty) to get the docker compose or docker build command.*`
->
->`docker run --rm -v /var/run/docker.sock:/var/run/docker.sock assaflavie/runlike CONTAINER_NAME`
->
->*or*
->
->`docker run --rm -v /var/run/docker.sock:/var/run/docker.sock red5d/docker-autocompose CONTAINER_NAME`
->
->*And yes this even works on a Synology*
->*if you don't know how you probably didn't read the [[Installation-Synology]]*
->
->**You might need to make use of [Paths Mapping](https://github.com/TRaSH-/bazarr/wiki/Settings#path-mappings)**
+> *And yes this even works on a Synology*
+> *if you don't know how you probably didn't read the [[Installation-Synology]]*
+
+**You might need to make use of [Paths Mapping](https://github.com/TRaSH-/bazarr/wiki/Settings#path-mappings)**
 
 ------
 
-### Why (or) do I need the Anti-Captcha?
+### Why (or) do I need the Anti-Captcha
 
->***Some providers require a Anti-Captcha when using their API.***
->
->![image-20200723180451078](images/image-20200723180451078.png)
->
->Choose the Anti-Captcha provider you want to use. and add the needed credentials.
->We recommend [Anti-Captcha.com](https://anti-captcha.com/).
+***Some providers require a Anti-Captcha when using their API.***
 
-------
+![image-20200723180451078](images/image-20200723180451078.png)
 
-### Why doesn't it find any subtitles?
-
-> Please check if you've done the following settings.
-> [First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
+Choose the Anti-Captcha provider you want to use. and add the needed credentials.
+We recommend [Anti-Captcha.com](https://anti-captcha.com/).
 
 ------
 
-### How do I enable the debug log?
+### Why doesn't it find any subtitles
 
-> Settings => General
-> ![](images/image-20200519215100814.png)
+Please check if you've done the following settings.
+[First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
 
 ------
 
-### How to report a problem?
+### How do I enable the debug log
 
->1. Start with enabling the debug log.
->2. Clear your logs and then try again to replicate your issue.
->3. Paste your logs on one of the following site.
->   - https://gist.github.com/
->   - https://hastebin.com/
->   - https://pastebin.com/
->4. Follow the step provided in [[Asking for help or report a problem]]
+`Settings` => `General`
+![](images/image-20200519215100814.png)
 
-### I'm a cloud user or run on a low powered device?
+------
 
-> We've collected a few Tips & Tweaks that could help that you can find in [[Performance-Tuning]]
+### How to report a problem
 
-### What are Forced Subtitles?
+1. Start with enabling the debug log.
+2. Clear your logs and then try again to replicate your issue.
+3. Paste your logs on one of the following site.
+   - <https://gist.github.com/>
+   - <https://hastebin.com/>
+   - <https://pastebin.com/>
+4. Follow the step provided in [[Asking for help or report a problem]]
 
->Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
->
->- Like Drakhari in Game of Thrones.
->- Star Trek when some speaks Klingon.
+### I'm a cloud user or run on a low powered device
 
-### What are Embedded Subtitles?
+We've collected a few Tips & Tweaks that could help that you can find in [[Performance-Tuning]]
 
-> Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
+### What are Forced Subtitles
+
+Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
+
+- Like Drakhari in Game of Thrones.
+- Star Trek when some speaks Klingon.
+
+### What are Embedded Subtitles
+
+Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
