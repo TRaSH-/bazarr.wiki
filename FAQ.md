@@ -73,7 +73,7 @@ We recommend [Anti-Captcha.com](https://anti-captcha.com/).
 ### Why doesn't it find any subtitles
 
 Please check if you've done the following settings.
-[First time installation configuration](/morpheus65535/bazarr/wiki/First-time-installation-configuration)
+[[First time installation configuration]]
 
 ------
 

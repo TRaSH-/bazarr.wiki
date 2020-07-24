@@ -12,6 +12,17 @@
 
 ---
 
+**FAQ**
+* [This path doesn't seems to be valid](https://github.com/TRaSH-/bazarr/wiki/FAQ#this-path-doesnt-seems-to-be-valid)
+* [Why (or) do I need the Anti-Captcha](https://github.com/TRaSH-/bazarr/wiki/FAQ#why-or-do-i-need-the-anti-captcha)
+* [Why doesn't it find any subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#why-doesnt-it-find-any-subtitles)
+* [What are Forced Subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#what-are-forced-subtitles)
+* [What are Embedded Subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#what-are-embedded-subtitles)
+* [[Performance Tuning]]
+* [[First time installation configuration]]
+
+---
+
 **Additional Configuration**
 
 * [[Settings]]
