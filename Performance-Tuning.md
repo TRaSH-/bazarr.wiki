@@ -20,14 +20,14 @@ And when you got allot of missing Subtitles.
 ### Enable Adaptive Searching.
 
 > ![image-20200724174903909](images/image-20200724174903909.png)
-> ``Settings` => `Subtitles` => `Performance / Optimization`
+> `Settings` => `Subtitles` => `Performance / Optimization`
 > Enable `Adaptive Searching`
 >
 > This setting reduce the searching frequency of specific media file after some time. This prevent searching every x hours for a subtitles that may not exist at all for now. Adaptive searching should be (Always) enabled when you got many missing subtitles.
 
 ### Disable scan for embedded Subtitles.
 
-> ``Settings` => `Subtitles` => `Performance / Optimization`
+> `Settings` => `Subtitles` => `Performance / Optimization`
 > Disable `Use Embedded Subtitles`
 > Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
 > Bazarr needs to look inside the video container to know which subtitles are in it this can be resource intensive for some low powered devices and also give issues with API Limits if you store your media on the cloud.
