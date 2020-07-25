@@ -106,7 +106,7 @@ We've collected a few Tips & Tweaks that could help that you can find in [[Perfo
 
 Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
 
-- Like Drakhari in Game of Thrones.
+- Like Dothraki in Game of Thrones.
 - Star Trek when some speaks Klingon.
 
 ------

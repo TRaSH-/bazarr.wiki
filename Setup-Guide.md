@@ -133,7 +133,7 @@ Enable this to require hearing-impaired subtitles instead of standard one.
 
 Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
 
-- Like Drakhari in Game of Thrones.
+- Like Dothraki in Game of Thrones.
 - Star Trek when some speaks Klingon.
 
  Values:
