@@ -239,6 +239,18 @@ Search multiple providers at once (Don't choose this on low powered devices)
 
 When disabled, this option force Bazarr to not take care of embedded subtitles when deciding if a language is missing.
 
+When enabled you several extra options
+
+![image-20200725150727044](images/image-20200725150727044.png)
+
+##### Ignore Embedded PGS Subtitles
+
+When enabled it Ignores PGS Subtitles in Embedded Subtitles detection. Only relevant if 'Use embedded Subtitles' is enabled.
+
+##### Show Only Desired Languages
+
+When enabled it Hide's embedded subtitles for languages that are not currently desired.
+
 #### Post-Processing
 
  ![image-20200723212422568](images/image-20200723212422568.png)

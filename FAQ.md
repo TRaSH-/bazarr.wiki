@@ -7,6 +7,7 @@
 - [I'm a cloud user or run on a low powered device](#im-a-cloud-user-or-run-on-a-low-powered-device)
 - [What are Forced Subtitles](#what-are-forced-subtitles)
 - [What are Embedded Subtitles](#what-are-embedded-subtitles)
+- [How do I reset my password](#how-do-i-reset-my-password)
 
 ### Where can I find the logs or database
 
@@ -114,6 +115,17 @@ Forced subtitle is the subtitle appearing on screen when the characters speak a 
 ### What are Embedded Subtitles
 
 Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
+they can be different formats in the container ex. .srt, PGS, etc
+
+------
+
+### How do I reset my password
+
+Edit your config.ini and change your auth type to None and restart Bazarr.
+
+![image-20200725145930627](images/image-20200725145930627.png)
+
+Your config.ini can be found in your [in the same location where your logs or database are](#where-can-i-find-the-logs-or-database)
 
 ------
 
