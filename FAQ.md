@@ -8,6 +8,7 @@
 - [What are Forced Subtitles](#what-are-forced-subtitles)
 - [What are Embedded Subtitles](#what-are-embedded-subtitles)
 - [How do I reset my password](#how-do-i-reset-my-password)
+- [Which external subtitles does Bazarr recognize](#which-external-subtitles-does-bazarr-recognize)
 
 ### Where can I find the logs or database
 
@@ -128,6 +129,14 @@ Edit your config.ini and change your auth type to None and restart Bazarr.
 ![image-20200725145930627](images/image-20200725145930627.png)
 
 Your config.ini can be found in your [in the same location where your logs or database are](#where-can-i-find-the-logs-or-database)
+
+------
+
+### Which external subtitles does Bazarr recognize
+
+Bazarr recognizes the following external subtitles during a disk scan to match which language subtitles you already got.
+
+`.srt', '.sub', '.smi', '.txt', '.ssa', '.ass', '.mpl , '.vtt'`
 
 ------
 

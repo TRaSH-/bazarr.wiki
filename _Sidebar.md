@@ -19,6 +19,7 @@
 * [What are Forced Subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#what-are-forced-subtitles)
 * [What are Embedded Subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#what-are-embedded-subtitles)
 * [How do I reset my password](https://github.com/TRaSH-/bazarr/wiki/FAQ#how-do-i-reset-my-password)
+* [Which external subtitles does Bazarr recognize](https://github.com/TRaSH-/bazarr/wiki/FAQ#which-external-subtitles-does-bazarr-recognize)
 
 ---
 
