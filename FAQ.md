@@ -136,7 +136,7 @@ Your config.ini can be found in your [in the same location where your logs or da
 
 Bazarr recognizes the following external subtitles during a disk scan to match which language subtitles you already got.
 
-`.srt', '.sub', '.smi', '.txt', '.ssa', '.ass', '.mpl , '.vtt'`
+`.srt`, `.sub`, `.smi`, `.txt`, `.ssa`, `.ass`, `.mpl`, `.vtt`
 
 ------
 
