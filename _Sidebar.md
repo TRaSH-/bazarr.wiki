@@ -15,7 +15,7 @@
 **FAQ**
 * [This path doesn't seems to be valid](https://github.com/TRaSH-/bazarr/wiki/FAQ#this-path-doesnt-seems-to-be-valid)
 * [Why (or) do I need the Anti-Captcha](https://github.com/TRaSH-/bazarr/wiki/FAQ#why-or-do-i-need-the-anti-captcha)
-* [Why doesn't it find any subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#why-doesnt-it-find-any-subtitles)
+* [Why doesn't Bazarr find any subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#why-doesnt-it-find-any-subtitles)
 * [What are Forced Subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#what-are-forced-subtitles)
 * [What are Embedded Subtitles](https://github.com/TRaSH-/bazarr/wiki/FAQ#what-are-embedded-subtitles)
 * [How do I reset my password](https://github.com/TRaSH-/bazarr/wiki/FAQ#how-do-i-reset-my-password)

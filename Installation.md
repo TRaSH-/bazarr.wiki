@@ -9,25 +9,25 @@
 
 To install Bazarr on Windows 7 or greater, just use our automated installer: [Bazarr installer](https://github.com/bazarr/bazarr.github.io/releases/latest/download/bazarr.zip)
 
-> **Please keep in mind that, by default, Bazarr service will run under Local System account that won't be able to access network shares. You need to change the account used for Bazarr service in `services.msc` console.**
+> **Please keep in mind that, by default, the Bazarr service will run under Local System account that won't be able to access network shares. You need to change the account used for Bazarr service in `services.msc` console.**
 
-If you install Bazarr in Program Files directory, the account under which it run **must have administrative privileges** for Bazarr to be able to update itself.
+If you install Bazarr in the `Program Files` directory, the account under which it runs **must have administrative privileges** for Bazarr to be able to update itself.
 
 Bazarr settings, logs and db are stored in `C:\ProgramData\Bazarr`.
 
-The start menu shortcut (that's opening the web UI) won't work anymore if you change Bazarr listening port or IP address.
+The start menu shortcut (it opens the web UI) won't work anymore if you change Bazarr listening port or IP address.
 
-Bazarr installed through this installer won't update from any other branch than master. If you've hard coded something else in `config.ini`, you must change it back to `master`.
+Bazarr installed through this installer won't update from any other branch other than master. If you've hard coded something else in `config.ini`, you must change it back to `master`.
 
 or you can run it from source the following way.
 
-bazarr require Python 3.7 or greater and can be run from source. This will use *git* as updater, so make sure that it's installed.
+bazarr requires Python 3.7 or greater and can be run from source. This will use *git* as the updater, so make sure that it's installed.
 
 1. Install [GIT](http://git-scm.com/)
 2. Install Python 3.7 or greater (latest is good) from [this link](https://www.python.org/downloads/release/python-381/) and make sure to check the box to have Python directory added to the system path variable.
 3. Open up CMD and go to the folder you want to install bazarr. Do not use `C:\Program Files` or `C:\Program Files (x86)` as you could run into strange issues. Something like `C:\bazarr` is a better choice.
 4. Run `git clone https://github.com/morpheus65535/bazarr.git`.
-5. Go to bazarr folder `cd bazarr`.
+5. Go to the bazarr folder `cd bazarr`.
 6. Install Python requirements using `pip install -r requirements.txt`.
 7. You can now start bazarr via `python bazarr.py` to start bazarr.
 8. Open your browser and go to `http://localhost:6767/`
@@ -85,7 +85,7 @@ Configuration files for Bazarr are stored in `/config`.
 ------
 ### MacOS
 
-bazarr require Python 3.6 or greater (**system Python 2.7.10 not supported**) and can be run from source. This will use *git* as updater, so make sure that it's installed.
+bazarr requires Python 3.7 or greater (**system Python 2.7.10 not supported**) and can be run from source. This will use *git* as the updater, so make sure that it's installed.
 
 How To Install Bazarr on Mac OS 10.14 in Terminal
 
@@ -93,7 +93,7 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 2. Install pyenv `brew install pyenv-virtualenv`
 3. Add Homebrew Directory To Path `export PATH="/usr/local/bin:/usr/local/sbin:$PATH"`
 4. Install Python 3.7 `brew install python`
-5. Add Python 2.7 Directory to Path `export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
+5. Add Python 3.7 Directory to Path `export PATH="/usr/local/opt/python/libexec/bin:$PATH"`
 6. Install virtualenv `pip install virtualenv`
 7. Create A Python 3.7 Virtual Environment `virtualenv -p /usr/local/bin/python venv`
 8. Activate The Virtual Environment `source venv/bin/activate`
@@ -103,9 +103,9 @@ How To Install Bazarr on Mac OS 10.14 in Terminal
 12. Install bazarr requirements `python -m pip install -r requirements.txt`
 13. Run bazarr `Python bazarr.py`
 
-To Run bazarr in future, open Terminal, Repeat steps 8, 9, 11, 13.
+To Run bazarr in future, open the Terminal, and Repeat steps 8, 9, 11, 13.
 
-bazarr will run in this Terminal session. Closing session will stop bazarr.
+bazarr will run in this Terminal session. Closing the session will stop bazarr.
 
 Access bazarr via browser at https://localhost:6767/
 

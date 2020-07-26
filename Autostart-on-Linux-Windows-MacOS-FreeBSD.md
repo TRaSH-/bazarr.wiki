@@ -10,7 +10,7 @@
 
 ### Windows
 
-> If you used the installer then it's already set for autostart.**
+> If you used the installer then it's already set to autostart.**
 If you installed it in another way in windows you can use the following.
 
 #### Installing Bazarr as a Windows Service using NSSM
@@ -52,7 +52,7 @@ If you installed it in another way in windows you can use the following.
 
 > **Be aware that this is provided as-is without any support from the team.**
 
-This is a systemd service file created by users of Bazarr. It assume you've installed Bazarr in: `/opt/bazarr`.
+This is a systemd service file created by users of Bazarr. It assumes you've installed Bazarr in: `/opt/bazarr`.
 
 You have to create a `bazarr.service` file in `/etc/systemd/system` that would contain the following text:
 
@@ -85,9 +85,9 @@ Then you need to enable the service using `sudo systemctl enable bazarr`
 
 #### Upstart script for Debian Ubuntu
 
-This is an init upstart file. It assumes you've installed Bazarr in: /opt/bazarr
+This is an init upstart file. It assumes you've installed Bazarr in: `/opt/bazarr`
 
-You have to create a bazarr.conf file in /etc/init/ (sudo nano /etc/init/bazarr.conf) that would contain the following text:
+You have to create a `bazarr.conf` file in `/etc/init/` (`sudo nano /etc/init/bazarr.conf`) that would contain the following text:
 
 ```php
 description "Upstart Script to run Bazarr as a service on Ubuntu/Debian based systems, as well as others"
@@ -128,7 +128,7 @@ You have to be running Python installed through Brew.
 
 The LaunchAgent should be named `com.github.morpheus65535.bazarr.plist` -  again, if you'd like something else, update the Label in the file itself as well.
 
-The file is installed to `~/Library/LaunchAgents` and the service will start when the user logs into the system. After installation, the service can be started immediately by running launchctl load `~/Library/LaunchAgents/com.github.morpheus65535.bazarr.plist`. The service can be stopped by running the same command replacing load with unload.
+The file is installed to `~/Library/LaunchAgents` and the service will start when the user logs into the system. After installation, the service can be started immediately by running `launchctl load ~/Library/LaunchAgents/com.github.morpheus65535.bazarr.plist`. The service can be stopped by running the same command replacing load with unload.
 
 Logs are written to `/usr/local/var/log/bazarr.log`.
 
@@ -164,8 +164,8 @@ Here's the file:
 
 #### Starting on boot
 
-- A user need to be created for Bazarr to run as a daemon, the script is written for a user called bazarr but this can be changed by modifying `bazarr_user="bazarr"` in /etc/rc.conf
-- Change permission on Bazarr directory by running the following command: `chown -R bazarr_user /usr/local/share/bazarr` where bazarr_user is the user you've created.
+- A user needs to be created for Bazarr to run as a daemon, the script is written for a user called bazarr but this can be changed by modifying `bazarr_user="bazarr"` in `/etc/rc.conf`
+- Change permissions on Bazarr directory by running the following command: `chown -R bazarr_user /usr/local/share/bazarr` where bazarr_user is the user you've created.
 - `nano /usr/local/etc/rc.d/bazarr`
 - Enter this:
 

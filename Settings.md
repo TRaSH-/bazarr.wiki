@@ -21,13 +21,13 @@ Valid IP4 address or '0.0.0.0' for all interfaces
 
 ##### Port Number
 
-Should be an available TCP port on the computer running Bazarr. Default is 6767 and is the recommended value.
+Should be an available TCP port on the computer running Bazarr. Default is 6767 and it is the recommended value.
 
 ##### URL Base
 
-This option give your the opportunity to serve Bazarr in a sub-directory. Ex.: `http://127.0.0.1:6767/bazarr/` instead of the default `http://127.0.0.1:6767/`
+This option gives you the opportunity to serve Bazarr in a sub-directory. Ex.: `http://127.0.0.1:6767/bazarr/` instead of the default `http://127.0.0.1:6767/`
 
-Meanly used when you use a reverse proxy, if you don't use a reverse proxy or don't know what it is leave this empty !!!
+Mainly used when you use a reverse proxy, if you don't use a reverse proxy or don't know what it is leave this empty!!!
 
 #### Security
 
@@ -35,7 +35,7 @@ Meanly used when you use a reverse proxy, if you don't use a reverse proxy or do
 
 ##### Authentication
 
-Select the type of authentication process desired from basic (browser popup) or forms login. Be aware that basic auth is not secure if not used in conjonction with SSL (using a reverse proxy).
+Select the type of authentication process desired from basic (browser popup) or forms login. Be aware that basic auth is not secure if not used in conjunction with SSL (using a reverse proxy).
 
 ##### Username
 
@@ -75,7 +75,7 @@ Enter here the password (if required) to authenticate to your proxy.
 
 ##### Ignored addresses
 
-Enter here (if required), a list of comma separated hostname or IPv4 addresses to be excluded from going through the proxy.
+Enter here (if required), a list of comma separated hostnames or IPv4 addresses to be excluded from going through the proxy.
 
 #### UI
 
@@ -87,7 +87,7 @@ Enter here (if required), a list of comma separated hostname or IPv4 addresses t
 
 ![image-20200723200459213](images/image-20200723200459213.png)
 
-This option enable debug logging and should be enabled for a short period to facilitate debugging process.
+This option enables debug logging and should be enabled for a short period to facilitate debugging process.
 
 #### Analytics
 
@@ -115,7 +115,7 @@ Enter the TCP port of your Sonarr instance. Default is 8989.
 
 ##### URL Base
 
-Mainly used by those who expose Sonarr behind a reverse proxy (ex.: /sonarr). Don't forget the leading slash. In fact, it should look exactly the same as in Sonarr settings. Meanly used when you use a reverse proxy.
+Mainly used by those who expose Sonarr behind a reverse proxy (ex.: /sonarr). Don't forget the leading slash. In fact, it should look exactly the same as in Sonarr settings. Mainly used when you use a reverse proxy.
 
 > **If you don't use a reverse proxy or don't know what it is leave this empty !!!**
 
@@ -137,7 +137,7 @@ Enter your Sonarr API key here.
 
 ##### Minimum Score
 
-Select the minimal score (in percentage) required for a subtitles file to be downloaded. *Are your subs often out of sync raise the score!*
+Select the minimal score (in percentage) required for a subtitles file to be downloaded. *Are your subs often out of sync? Raise the score!*
 
 ##### Download Only Monitored
 
@@ -146,7 +146,7 @@ Automatic download of Subtitles will only happen for monitored shows/episodes in
 ##### Exluded Tags
 
 Episodes from series with those tags (case sensitive) in Sonarr will be excluded from automatic download of Subtitles.
-In Sonarr you add a own made tag for different reason to a shows, in this case the shows with this tag will be ignored by Bazarr. examples: `dutch`, `anime`
+In Sonarr you add a custom made tag to a show, in this case the shows with these tags will be ignored by Bazarr. examples: `dutch`, `anime`
 
 ##### Excluded Series Types
 
@@ -158,7 +158,7 @@ Options: Standard, Anime, Daily
 ![image-20200723144000147](images/image-20200723144000147.png)
 
 **You should only use this section if Sonarr and Bazarr use a different path to access the same episode file (.mkv).**
-**(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with dockers.)**
+**(for example if you run Sonarr on a different device then Bazarr or have a Synology and mix packages with Docker.)**
 
 > ![animated-exclamation-mark-image-0006](images/animated-exclamation-mark-image-0006.gif)
 >
@@ -180,13 +180,13 @@ The common part of both path can be discarded and you should use those values:
 * Path for Sonarr: `/media/tv_shows/`
 * Path for Bazarr: `\\nas\tv\`
 
-> *If everything runs on dockers you normally don't need to use this except if you got messed up paths and then it would be smarter to fix those first to have consistent and well planned paths.*
+>  *If everything runs on Docker you normally don't need to use this. Except if you have messed up path mappings and then it would be smarter to fix those first to have consistency and well planned paths.*
 
 ------
 
 ### Radarr
 
-The same setup as you did for Sonarr except for the default Port Numbet: 7878
+The same setup as you did for Sonarr except for the default Port Numbert: 7878
 
 ------
 
@@ -198,7 +198,7 @@ The same setup as you did for Sonarr except for the default Port Numbet: 7878
 
 ##### Subtitle Folder
 
-Choose the location where you want that your subtitles will be stored, `Alongside Media File` is the recommended value.
+Choose the location where you want your subtitles to be stored, `Alongside Media File` is the recommended value.
 
 ##### Upgrade Previously Downloaded Subtitles
 
@@ -210,13 +210,13 @@ Number of days to go back in history to upgrade Subtitles (up to 30).
 
 ##### Upgrade Manually Downloaded Subtitles
 
-Enable or disable upgrade of manually searched and downloaded Subtitles.
+Enable or disable the upgrade of manually searched and downloaded subtitles.
 
 #### Anti-Captcha Options
 
 ![image-20200723180451078](images/image-20200723180451078.png)
 
-Choose the Anti-Captcha provider you want to use. and add the needed credentials.
+Choose the Anti-Captcha provider you want to use. and add the necessary credentials.
 
 > We recommend [Anti-Captcha.com](https://anti-captcha.com/).
 
@@ -228,8 +228,8 @@ Choose the Anti-Captcha provider you want to use. and add the needed credentials
 
 ##### Adaptive Searching
 
-When enabled, Bazarr will search less frequently to limit call to providers.
-this option enables search on a weekly basis for episodes or movies that are unsuccessful after 4 weeks.
+When enabled, Bazarr will search less frequently to limit API calls to providers.
+This option enables search on a weekly basis for episodes or movies that are unsuccessful after 4 weeks.
 
 ##### Search Enabled Providers Simultaneously
 
@@ -237,7 +237,7 @@ Search multiple providers at once (Don't choose this on low powered devices)
 
 ##### Use Embedded Subtitles
 
-When disabled, this option force Bazarr to not take care of embedded subtitles when deciding if a language is missing.
+When disabled, this option forces Bazarr to not take care of embedded subtitles when deciding if a language is missing.
 
 When enabled you several extra options
 
@@ -245,11 +245,11 @@ When enabled you several extra options
 
 ##### Ignore Embedded PGS Subtitles
 
-When enabled it Ignores PGS Subtitles in Embedded Subtitles detection. Only relevant if 'Use embedded Subtitles' is enabled.
+When enabled it Ignores PGS Subtitles in `Embedded Subtitles` detection. Only relevant if `Use embedded Subtitles` is enabled.
 
 ##### Show Only Desired Languages
 
-When enabled it Hide's embedded subtitles for languages that are not currently desired.
+When enabled it hides embedded subtitles for languages that are not wanted.
 
 #### Post-Processing
 
@@ -257,11 +257,11 @@ When enabled it Hide's embedded subtitles for languages that are not currently d
 
 ##### Encode Subtitles To UTF8
 
-Re-encode downloaded Subtitles to UTF8. Should be left enabled in most case.
+Re-encode downloaded Subtitles to UTF8. Should be left enabled in most cases.
 
 ##### Enable CHMOD
 
-This option, only available on *nix based operating system, give the possibility to set permission on subtitles file created by Bazarr.
+This option,it is only available on *nix based operating systems, gives the possibility to set permissions on subtitle files created by Bazarr.
 
 ##### Subtitles synchronization
 
@@ -269,11 +269,11 @@ Enable the subtitles synchronization after downloading a subtitles.
 
 ##### Subtitles synchronization score threshold for series
 
-Only synchronize the subtitles if the score is below your choosen score.
+Only synchronize the subtitles if the score is below your chosen score.
 
 ##### Subtitles synchronization score threshold for movies
 
-Only synchronize the subtitles if the score is below your choosen score.
+Only synchronize the subtitles if the score is below your chosen score.
 
 #### Use Custom Post-Processing
 
@@ -285,11 +285,11 @@ Enable the post-processing execution after downloading a subtitles.
 
 ##### Post-processing score threshold for series
 
-Post-processing only  if the score is below your choosen score.
+Only runs Post-processing if the score is below your chosen score.
 
 ##### Post-processing score threshold for movies
 
-Post-processing only  if the score is below your choosen score.
+Only runs Post-processing  if the score is below your chosen score.
 
 ##### Post-processing command
 
@@ -331,16 +331,16 @@ Enable the automatic selection of desired languages for new series added **after
 
 ##### Forced
 
- Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
+Forced subtitles are the subtitles appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in the scene.
 
 - Like Dothraki in Game of Thrones.
-- Star Trek when some speaks Klingon.
+- Star Trek when someone speaks Klingon.
 
  Values:
 
 - False: Search for normal subtitles.
-- True: Search for only forced subtitles. (keep in mind that forced sub aren't available in every languages and are hard to find).
-- Both: Search for normal subtitles and for forced subtitles.
+- True: Search for only forced subtitles. (keep in mind that forced subs aren't available in every languages and are hard to find).
+- Both: Search for normal subtitles and forced subtitles.
 
 ##### Movies Default Setting
 
@@ -352,7 +352,7 @@ Same as for series.
 
  ![image-20200520235129443](images/image-20200520235129443.png)
 
-Select the subtitles providers you would like to enable. it's best to select multiple providers and create/use a account with them especially when you got allot of wanted subtitles.
+Select the subtitles providers you would like to enable. It is best to select multiple providers and create/use a account with them especially when you have a lot of wanted subtitles.
 Some subtitle providers requires a extra paid Anti-Captcha Service.
 
 > ***If possible don't forget to support them for their free service***
@@ -361,7 +361,7 @@ Some subtitle providers requires a extra paid Anti-Captcha Service.
 
 ### Notifications
 
-For each provider, you need to enable it (if desired) and, in the corresponding input field, provide a valid config string as described in Apprise [wiki](https://github.com/caronc/apprise/wiki).
+For each notification provider, you need to enable (if desired) and, in the corresponding input field, provide a valid config string as described in Apprise [wiki](https://github.com/caronc/apprise/wiki).
 
 ------
 
@@ -373,15 +373,15 @@ For each provider, you need to enable it (if desired) and, in the corresponding 
 
 ##### Update Series list from Sonarr
 
-How often sync with Sonarr for new Series
+How often to sync with Sonarr for new Series
 
 ##### Update Episodes list from Sonarr
 
-How often sync with Sonarr for new Episodes
+How often to sync with Sonarr for new Episodes
 
 ##### Update Movies list from Radarr
 
-How often sync with Radarr for new Movies
+How often to sync with Radarr for new Movies
 
 #### Disk Indexing
 
@@ -421,4 +421,4 @@ How often should Bazarr Search for Missing Movies Subtitles
 
 ##### Upgrade previously downloaded Subtitles
 
-How often should BazarrUpgrade previously downloaded Subtitles
+How often should Bazarr upgrade previously downloaded Subtitles

@@ -1,14 +1,14 @@
 Do you need help or want to report a problem or a bug? You can do that several ways.
 
-For a problem or question we suggest to use [Discord](https://discord.gg/MH2e2eb).
+For a problem or question we suggest using [Discord](https://discord.gg/MH2e2eb).
 If you actually found a valid bug please use [Github](https://github.com/morpheus65535/bazarr/issues/new?template=bug_report.md) and perhaps report it also on  [Discord](https://discord.gg/MH2e2eb) providing a link to your Github issue.
 
 #### But before asking for help or reporting a problem
 
-- Make sure you searched the wiki and the especially the [[FAQ]].
+- Make sure you have searched the wiki and the especially the [[FAQ]].
 - Provide us with as much info as possible.
 - Clearly describe the problem.
-- Briefly describe your setup, including things like your OS and which version of Bazarr (System => Status => About). Upgrade to the lastest if possible.
+- Briefly describe your setup, including things like your OS and which version of Bazarr (System => Status => About). Upgrade to the latest if possible.
 - Tell us what you've tried already.
 - Use the [[Logging and Log Files]] wiki article how to enable debug logging and where to find them.
 - **Don't use screenshots of log files.**

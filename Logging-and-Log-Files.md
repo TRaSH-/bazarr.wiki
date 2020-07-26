@@ -8,7 +8,7 @@ If you need help with Bazarr or want to report a problem it's best to start with
 
 ### Where can you find the logs
 
-You can find the location for your database and logfile in the following location depending where and how you installed it.
+You can find the location for your database and log file in the following location depending where and how you installed it.
 
 **Windows Installation:** `%programdata%\Bazarr`
 

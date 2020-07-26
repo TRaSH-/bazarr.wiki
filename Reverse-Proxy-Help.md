@@ -44,4 +44,4 @@
 
 ### Dockers
 
-Use the [Letsencrypt container](https://hub.docker.com/r/linuxserver/letsencrypt/) is has already pre-configured .conf files for subfolder and subdomain to make is easy.
+Use the [Letsencrypt container](https://hub.docker.com/r/linuxserver/letsencrypt/), it has already pre-configured `.conf` files for subfolder and subdomain to make is easy.

@@ -1,7 +1,7 @@
 - [Where can I find the logs or database](#where-can-i-find-the-logs-or-database)
 - [This path doesn't seems to be valid](#this-path-doesnt-seems-to-be-valid)
 - [Why (or) do I need the Anti-Captcha](#why-or-do-i-need-the-anti-captcha)
-- [Why doesn't it find any subtitles](#why-doesnt-it-find-any-subtitles)
+- [Why doesn't Bazarr find any subtitles](#why-doesnt-bazarr-find-any-subtitles)
 - [How do I enable the debug log](#how-do-i-enable-the-debug-log)
 - [How to report a problem](#how-to-report-a-problem)
 - [I'm a cloud user or run on a low powered device](#im-a-cloud-user-or-run-on-a-low-powered-device)
@@ -11,15 +11,15 @@
 
 ### Where can I find the logs or database
 
-You can find the location for your database and logfile in the following location depending where and how you installed it.
+You can find the location for your database and log file in the following location depending where and how you installed it.
 
 **Windows Installation:**
 `%programdata%\Bazarr`
 
-**Dockers: linuxserver/bazarr**
+**Docker: linuxserver/bazarr**
 `/config/db` and `/config/log`
 
-**Dockers: hotio/bazarr**
+**Docker: hotio/bazarr**
 `/config/app/db` and `/config/app/log`
 
 **Source and other Installation:**
@@ -41,11 +41,12 @@ Run Bazarr's service as another user that has access to that share.  You need to
 **You're using a mapped network drive (not a UNC path).**
 Change your paths to UNC paths (`\\server\share`) both in Sonarr, Radarr and Bazarr will be able to access those files.
 
-**Your docker/containers volume paths don't match with Sonarr/Radarr**
+**Your docker containers volume paths don't match with Sonarr/Radarr**
 make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
 
-> *If you're using dockers and get this warning and need help with it provide us with the docker compose or docker build command of Bazarr and Sonarr/Radarr !!!*
-> *If you're using a system with a GUI(Synology, Unraid, OVM, etc) to configure dockers use on of the following from terminal(putty) to get the docker compose or docker build command.*`
+>  *If you're using docker and get this warning and need help with it provide us with the docker compose or docker build command of Bazarr and Sonarr/Radarr !!!*
+>
+> *If you're using a system with a GUI(Synology, unRAID, OMV, etc.) to configure docker use one of the following from terminal(puTTy) to get the docker compose or docker build command.*`
 >
 > `docker run --rm -v /var/run/docker.sock:/var/run/docker.sock assaflavie/runlike CONTAINER_NAME`
 >
@@ -66,14 +67,15 @@ make sure Bazarr uses the identical volume paths as Sonarr and Radarr.
 
 ![image-20200723180451078](images/image-20200723180451078.png)
 
-Choose the Anti-Captcha provider you want to use. and add the needed credentials.
+Choose the Anti-Captcha provider you want to use, and add the needed credentials.
+
 We recommend [Anti-Captcha.com](https://anti-captcha.com/).
 
 ------
 
-### Why doesn't it find any subtitles
+### Why doesn't Bazarr find any subtitles
 
-Please check if you've done the following settings.
+Please check if you've configured the following settings.
 [[First time installation configuration]]
 
 ------
@@ -88,27 +90,27 @@ Please check if you've done the following settings.
 ### How to report a problem
 
 1. Start with enabling the debug log.
-2. Clear your logs and then try again to replicate your issue.
-3. Paste your logs on one of the following site.
+2. Clear your logs and then try to replicate your issue.
+3. Paste your logs on one of the following sites.
    - <https://gist.github.com/>
    - <https://hastebin.com/>
    - <https://pastebin.com/>
-4. Follow the step provided in [[Asking for help or report a problem]]
+4. Follow the steps provided in [[Asking for help or report a problem]]
 
 ------
 
 ### I'm a cloud user or run on a low powered device
 
-We've collected a few Tips & Tweaks that could help that you can find in [[Performance-Tuning]]
+We've collected a few Tips & Tweaks that could help, you can find them in [[Performance-Tuning]]
 
 ------
 
 ### What are Forced Subtitles
 
-Forced subtitle is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in a scene.
+Forced subtitles is the subtitle appearing on screen when the characters speak a foreign or alien language, or there is a sign, location, or other text in the scene.
 
 - Like Dothraki in Game of Thrones.
-- Star Trek when some speaks Klingon.
+- Star Trek when someone speaks Klingon.
 
 ------
 

@@ -1,4 +1,4 @@
-We gathered some info for people that use Bazarr on a low powered device like a RaspberryPi or when you have your media stored in the cloud.
+We gathered some info from people that use Bazarr on a low powered device like a RaspberryPi or when you have your media stored in the cloud.
 And when you got allot of missing Subtitles.
 
 ### Disable periodic scan for existing Subtitles.
@@ -24,14 +24,14 @@ If you got allot of missing/wanted subtitles change the  search frequency to a b
 `Settings` => `Subtitles` => `Performance / Optimization`
 Enable `Adaptive Searching`
 
-This setting reduce the searching frequency of specific media file after some time. This prevent searching every x hours for a subtitles that may not exist at all for now. Adaptive searching should be (Always) enabled when you got many missing subtitles.
+This setting reduces the searching frequency of specific media files after some time. This prevents searching every x hours for subtitles that may not exist at all for now. Adaptive searching should be (Always) enabled when you have many missing subtitles.
 
 ### Disable scan for embedded Subtitles.
 
 `Settings` => `Subtitles` => `Performance / Optimization`
 Disable `Use Embedded Subtitles`
 Embedded subtitles are subtitles that are in the video container (mkv, mp4, etc)
-Bazarr needs to look inside the video container to know which subtitles are in it this can be resource intensive for some low powered devices and also give issues with API Limits if you store your media on the cloud.
+Bazarr needs to look inside the video container to know which subtitles are in it this can be resource intensive for some low powered devices and also give you issues with API Limits if you store your media on the cloud.
 
 > This does mean it will ignore the embedded subtitles and will search for matching subtitles but that uses less resources.
 
@@ -44,7 +44,6 @@ Example a RaspberryPi.
 
 - Set scanning to only monitored and unmonitor ended shows in Sonarr/Radarr.
   And enable them later.
-- Disable shows, movies that won't have subs ever in your preferred language some shows won't get subs ever, Keep in mind allot of subs are user made. And some shows or movies are just not worth the time Except Google translate or HI.
+- Disable shows, movies that won't have subs ever in your preferred language some shows won't get subs ever. Keep in mind a lot of subs are user made. And some shows or movies are just not worth the time to create.
 - More Providers
 - Pay for anti-captha for the other providers that need it
-

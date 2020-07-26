@@ -1,10 +1,10 @@
->For now it's only possible to run Bazarr when you are able to run dockers on your Synology.
->We will try to explain the basics how to setup Bazarr on Synology with dockers.
+>For now it's only possible to run Bazarr when you are able to run Docker on your Synology.
+>We will try to explain the basics how to setup Bazarr on Synology with Docker.
 
 **NOTE:**
 
->Depending if you're smart and decide switch everything to dockers then you're done after this guide.
->If you decide to mix packages with dockers you will need to mess with [Path Mappings](/Settings#path-mappings-for-shows).
+>Depending if you're smart and decide switch everything to Docker then you're done after this guide.
+>If you decide to mix packages with docker you will need to mess with [Path Mappings](/Settings#path-mappings-for-shows).
 
 
 
@@ -18,7 +18,8 @@ You will need to SSH into your Synology.
 If you didn't already enable it you need to do that first
 ![](images/image-20200126134857716.png)
 
-Then use a program like Putty or something and put in your ip of your Synology and select SSH.
+Then use a program like Putty and SSH to your Synology.
+
 Login if you get a popup asking if you want to trust the key,
 Just press `OK` or `ACCEPT`
 
@@ -45,7 +46,7 @@ Install(if you didn't do that already) and open docker.
 
 ![](images/image-20200126135742435.png)
 
-Select `Registery` and type `bazarr` in the search bar.
+Select `Registry` and type `bazarr` in the search bar.
 We recommend to use one of the following 2 images.
 `linuxserver/bazarr` or `hotio/bazarr`.
 For this example I will use the `hotio/bazarr`.
@@ -66,14 +67,14 @@ Then double click on the created image.
 ##### General Settings
 ![](images/image-20200126141004392.png)
 
-1. Give it a decent container name if you want.
+1. Give the  container a friendly name (e.g. `bazarr`).
 2. Enable this (not sure if it's needed but you can test that later yourself)
 3. Then select `Advanced Setttings`
 
 ##### Advanced Settings
 ![](images/image-20200126141208906.png)
 
-Select Enable auto-start if you want that Bazarr auto starts.
+Select `Enable auto-restart` if you want Bazarr to autostarts.
 
 ###### Advanced Settings - Volume
 ![](images/image-20200126142312749.png)
@@ -82,7 +83,7 @@ Click on `Add Folder`
 
 ![](images/image-20200126143233044.png)
 
-Create a folder `config` and create in that folder a folder called `bazarr`.
+Create a folder named `config` and create in that folder a folder called `bazarr`.
 This will be used for the database, config and log files.
 
 ![](images/image-20200126143412392.png)
@@ -98,7 +99,7 @@ Change the `local port` from `automatic` to the official port `6767`.
 ![](images/image-20200126143849817.png)
 
 Now we need to add the `PUID` and `PGID` that we wrote down earlier.
-if you don't have the `PUID` and `PGID` option as variable then add it your self.
+If you don't have the `PUID` and `PGID` option as variable then add it yourself.
 
 Then click `Apply` and `Next`.
 
@@ -118,8 +119,8 @@ and then follow the [[Setup-Guide]].
 
 #### Install Bazarr using SSH
 
-First create a `config` folder in your `docker`  folder and create also a `bazarr` folder in it.
-then you ssh in to your Synology and you type one of the the following depending which image you want to use.
+First create a `config` folder in your `docker`  folder and create a `bazarr` folder in it.
+Then you ssh into your Synology and you type one of the the following depending which image you want to use.
 
 ###### Stable build:
 hotio/bazarr
@@ -148,10 +149,6 @@ linuxserver/bazarr
 
 ------
 
-If you still decide to 
-
-
-
 For his Wiki/Guide I used the following sources being that I don't have a Synology myself.
 
 [Dr_Frankenstein's Tech Stuff](https://drfrankenstein.co.uk/2017/03/28/setting-up-radarr-in-docker-on-a-synology-nas/)
@@ -160,5 +157,5 @@ For his Wiki/Guide I used the following sources being that I don't have a Synolo
 
 [DSM 6.2 Online Demo](https://demo.synology.com/en-global/dsm)
 
-Help of some Synology users on the [Discord Server](https://discord.gg/MH2e2eb).
+Help from some Synology users on the [Discord Server](https://discord.gg/MH2e2eb).
 
